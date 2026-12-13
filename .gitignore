@@ -7,3 +7,12 @@ logs/
 *.suo
 .DS_Store
 Thumbs.db
+
+# env files, keys and builds — never committed
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+bin/
+obj/
